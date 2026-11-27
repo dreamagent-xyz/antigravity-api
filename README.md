@@ -8,7 +8,7 @@
 > Direct cloud integration powering **Gemini 3.8 Flash (High / Medium / Low)**, **Claude Sonnet 4.6 (Thinking)**, **Claude Opus 4.6**, **Gemini 3 Flash**, and **GPT-OSS 120B**.  
 > **100% Drop-In Compatible with OpenAI & Anthropic SDKs.**
 
-[![GitHub Stars](https://img.shields.io/github/stars/vikrant-project/antigravity-api?style=for-the-badge&logo=github&color=6366f1)](https://github.com/vikrant-project/antigravity-api)
+[![GitHub Stars](https://img.shields.io/github/stars/dreamagent-xyz/antigravity-api?style=for-the-badge&logo=github&color=6366f1)](https://github.com/dreamagent-xyz/antigravity-api)
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
@@ -135,7 +135,7 @@ Double-click **`start.bat`** or run via PowerShell:
 
 ```powershell
 # Clone the repository
-git clone https://github.com/vikrant-project/antigravity-api.git
+git clone https://github.com/dreamagent-xyz/antigravity-api.git
 cd antigravity-api
 
 # Install dependencies
@@ -151,7 +151,7 @@ python run.py --port 8000
 
 ```bash
 # Clone the repository
-git clone https://github.com/vikrant-project/antigravity-api.git
+git clone https://github.com/dreamagent-xyz/antigravity-api.git
 cd antigravity-api
 
 # Make start script executable and run
@@ -164,7 +164,7 @@ chmod +x start.sh
 ### 3. Arch Linux / Manjaro / Fedora
 
 ```bash
-git clone https://github.com/vikrant-project/antigravity-api.git
+git clone https://github.com/dreamagent-xyz/antigravity-api.git
 cd antigravity-api
 
 # Setup virtual environment
@@ -181,7 +181,7 @@ python3 run.py --host 0.0.0.0 --port 8000
 ### 4. macOS (Apple Silicon M1/M2/M3 & Intel)
 
 ```bash
-git clone https://github.com/vikrant-project/antigravity-api.git
+git clone https://github.com/dreamagent-xyz/antigravity-api.git
 cd antigravity-api
 
 # Setup Python environment
@@ -201,7 +201,7 @@ Deploy instantly on AWS EC2, GCP Compute Engine, DigitalOcean, Hetzner, or Railw
 
 ```bash
 # Clone and enter
-git clone https://github.com/vikrant-project/antigravity-api.git
+git clone https://github.com/dreamagent-xyz/antigravity-api.git
 cd antigravity-api
 
 # Configure token in .env or pass token.json
@@ -349,5 +349,5 @@ For a detailed technical breakdown of how Google's `agy` binary was decompiled, 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 <div align="center">
-  <b>Built with ❤️ by Vikrant Rana (<a href="https://github.com/vikrant-project">@vikrant-project</a>)</b>
+  <b>Built with ❤️ by Vikrant Rana (<a href="https://github.com/dreamagent-xyz">@dreamagent-xyz</a>)</b>
 </div>
